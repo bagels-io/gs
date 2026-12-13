@@ -17,7 +17,7 @@
 
 ## What it is
 
-[The Genius Square](https://en.wikipedia.org/wiki/The_Genius_Square) is a
+[The Genius Square](https://www.smartgames.eu/uk/one-player-games/genius-square) is a
 two-player race: roll the dice, put the blockers on the board, and the first to
 fill the rest with all nine pieces wins. Ordinary rolls have thousands of
 solutions. **GS Duel** sets up boards that have **exactly one**, so every game
