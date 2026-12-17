@@ -1,6 +1,6 @@
 // Makes the app open instantly, even on a slow connection. Scores always come
 // from the network (/api is never cached) so phones can't show stale results.
-const CACHE = "gs-v2";
+const CACHE = "gs-v3";
 const PAGES = ["/", "/solo", "/leaderboard"];
 
 self.addEventListener("install", (event) => {
